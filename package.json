@@ -4,6 +4,7 @@
     "description": "",
     "main": "dist/index.js",
     "type": "module",
+    "packageManager": "bun@1.4.4",
     "scripts": {
         "build": "tsc",
         "changeset": "changeset",
